@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/amorepacific/static/css/main.755c84b8.css",
+    "main.js": "/amorepacific/static/js/main.652e4cc1.js",
+    "static/js/453.f5750e86.chunk.js": "/amorepacific/static/js/453.f5750e86.chunk.js",
+    "index.html": "/amorepacific/index.html",
+    "main.755c84b8.css.map": "/amorepacific/static/css/main.755c84b8.css.map",
+    "main.652e4cc1.js.map": "/amorepacific/static/js/main.652e4cc1.js.map",
+    "453.f5750e86.chunk.js.map": "/amorepacific/static/js/453.f5750e86.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.755c84b8.css",
+    "static/js/main.652e4cc1.js"
+  ]
+}
